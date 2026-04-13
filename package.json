@@ -1,0 +1,15 @@
+{
+  "name": "bcstamp-agent",
+  "version": "1.0.0",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "bin": "agent.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "pkg": {
+    "targets": ["node18-win-x64"]
+  }
+}
